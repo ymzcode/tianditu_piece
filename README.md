@@ -1,3 +1,5 @@
+
+
 # 介绍
 
 tianditu_piece是一个以天地图JavaScript API 4.0为基础，整合地图应用中常见的功能，并探索&创造地图应用更多可能性的项目。
@@ -6,9 +8,16 @@ tianditu_piece是一个以天地图JavaScript API 4.0为基础，整合地图应
 
 # 安装&运行
 
+安装依赖并启动开发服务器：
 ```
 npm install
 npm run dev
+```
+
+构建生产版本及本地预览：
+```
+npm run build
+npm run preview
 ```
 
 # 注意
